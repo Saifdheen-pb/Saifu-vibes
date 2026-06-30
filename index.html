@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saifudheen — Full Stack Developer (MERN)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR styled like an editor tab bar -->
+    <nav class="navbar">
+        <div class="logo"><span class="logo-bracket">&lt;</span>Saifudheen<span class="logo-bracket">/&gt;</span></div>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home"><span class="tab-dot"></span>home</a></li>
+            <li><a href="#about"><span class="tab-dot"></span>about</a></li>
+            <li><a href="#skills"><span class="tab-dot"></span>skills</a></li>
+            <li><a href="#projects"><span class="tab-dot"></span>projects</a></li>
+            <li><a href="#contact"><span class="tab-dot"></span>contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-inner">
+            <div class="editor-window hero-editor">
+                <div class="editor-chrome">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="editor-filename">Saifudheen</span>
+                </div>
+                <div class="editor-body">
+                    <div class="code-line"><span class="ln">1</span><span class="code"><span class="c-key">const</span> <span class="c-var">developer</span> <span class="c-op">=</span> <span class="c-punc">{</span></span></div>
+                    <div class="code-line"><span class="ln">2</span><span class="code">&nbsp;&nbsp;<span class="c-prop">name</span><span class="c-punc">:</span> <span class="c-str">"Saifudheen"</span><span class="c-punc">,</span></span></div>
+                    <div class="code-line"><span class="ln">3</span><span class="code">&nbsp;&nbsp;<span class="c-prop">role</span><span class="c-punc">:</span> <span class="c-str">"Full Stack Developer"</span><span class="c-punc">,</span></span></div>
+                    <div class="code-line"><span class="ln">4</span><span class="code">&nbsp;&nbsp;<span class="c-prop">based_in</span><span class="c-punc">:</span> <span class="c-str">"Kerala, India"</span><span class="c-punc">,</span></span></div>
+                    <div class="code-line"><span class="ln">5</span><span class="code">&nbsp;&nbsp;<span class="c-prop">stack</span><span class="c-punc">:</span> <span class="c-punc">[</span><span class="c-str">"MongoDB"</span><span class="c-punc">,</span> <span class="c-str">"Express"</span><span class="c-punc">,</span> <span class="c-str">"React"</span><span class="c-punc">,</span> <span class="c-str">"Node"</span><span class="c-punc">]</span><span class="c-punc">,</span></span></div>
+                    <div class="code-line"><span class="ln">6</span><span class="code">&nbsp;&nbsp;<span class="c-prop">available</span><span class="c-punc">:</span> <span class="c-bool">true</span><span class="cursor-blink">|</span></span></div>
+                    <div class="code-line"><span class="ln">7</span><span class="code"><span class="c-punc">};</span></span></div>
+                </div>
+            </div>
+
+            <p class="hero-tagline">I build full stack web apps — from MongoDB schemas to React interfaces.</p>
+
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Contact Me</a>
+                <a href="#projects" class="btn btn-ghost">View Work →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <div class="section-label"><span class="label-num">01</span><span class="label-text">about.js</span></div>
+
+        <div class="about-grid">
+            <div class="about-image">
+                <div class="editor-chrome small">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="editor-filename">profile.png</span>
+                </div>
+                <img src="profile.jpg" alt="Saifudheen profile photo">
+            </div>
+
+            <div class="about-text">
+                <h2>About me</h2>
+                <p>
+                    I'm Saifudheen, a full stack developer working across the MERN
+                    stack — building REST APIs with Node and Express, modeling data
+                    in MongoDB, and shipping interfaces in React. I like owning a
+                    feature end to end, from the database to the pixel.
+                </p>
+
+                <div class="info-card">
+                    <div class="info-row"><span class="info-key">name</span><span class="info-colon">:</span><span class="info-val">"Saifudheen"</span></div>
+                    <div class="info-row"><span class="info-key">location</span><span class="info-colon">:</span><span class="info-val">"Kerala, India"</span></div>
+                    <div class="info-row"><span class="info-key">stack</span><span class="info-colon">:</span><span class="info-val">"MongoDB · Express · React · Node"</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+        <div class="section-label"><span class="label-num">02</span><span class="label-text">skills.js</span></div>
+        <h2>My skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-box">
+                <div class="skill-head">
+                    <span class="skill-name">React.js</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress"><div class="progress-bar react" data-width="85"></div></div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-head">
+                    <span class="skill-name">Node.js</span>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress"><div class="progress-bar node" data-width="80"></div></div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-head">
+                    <span class="skill-name">Express.js</span>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress"><div class="progress-bar express" data-width="80"></div></div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-head">
+                    <span class="skill-name">MongoDB</span>
+                    <span class="skill-percent">75%</span>
+                </div>
+                <div class="progress"><div class="progress-bar mongo" data-width="75"></div></div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-head">
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress"><div class="progress-bar js" data-width="85"></div></div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-head">
+                    <span class="skill-name">HTML / CSS</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress"><div class="progress-bar html" data-width="90"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+        <div class="section-label"><span class="label-num">03</span><span class="label-text">projects.js</span></div>
+        <h2>My projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="editor-chrome small">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="editor-filename">taskManager.api</span>
+                </div>
+                <div class="project-body">
+                    <h3>Task Manager</h3>
+                    <p>Full stack MERN app with auth, REST API and a React dashboard.</p>
+                    <a href="#" class="btn btn-ghost small">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="editor-chrome small">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="editor-filename">blogApp.api</span>
+                </div>
+                <div class="project-body">
+                    <h3>Blog Platform</h3>
+                    <p>CRUD blog with MongoDB storage, Express routes and React UI.</p>
+                    <a href="#" class="btn btn-ghost small">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="editor-chrome small">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="editor-filename">ecommerce.api</span>
+                </div>
+                <div class="project-body">
+                    <h3>E-commerce Store</h3>
+                    <p>Product catalog, cart and checkout flow backed by a Node API.</p>
+                    <a href="#" class="btn btn-ghost small">View Project →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <div class="section-label"><span class="label-num">04</span><span class="label-text">contact.js</span></div>
+        <h2>Contact me</h2>
+
+        <form class="contact-box">
+            <div class="editor-chrome small">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="editor-filename">message.send()</span>
+            </div>
+            <div class="contact-fields">
+                <label for="cname">name <span class="req">*</span></label>
+                <input id="cname" type="text" placeholder="Your Name" required>
+
+                <label for="cemail">email <span class="req">*</span></label>
+                <input id="cemail" type="email" placeholder="you@example.com" required>
+
+                <label for="cmsg">message <span class="req">*</span></label>
+                <textarea id="cmsg" placeholder="Tell me about your project..." required></textarea>
+
+                <button type="submit" class="btn btn-primary full">Send Message</button>
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Saifudheen — Built with HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
